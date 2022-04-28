@@ -10,7 +10,7 @@ This extension has command line for import available cities. currently only supp
 
 ### Import cities data
 ##### if **<country_ID>** is not specified, the module will import all available cities.
-- `customer-address:region-import <country_ID>`
+- `php bin/magento customer-address:region-import <country_ID>`
 
 ### Custom City Data
 if you want create custom data for your purpose, inside this module has a csv file located at :
@@ -19,4 +19,4 @@ you can make a new file and make the data structure same as **ID.csv** ,  after 
 
 ### for example
 - add new file `<module_root>/Files/US.csv`, csv format must be exactly the same.
-- import using command line, `customer-address:region-import US`
+- import using command line, `php bin/magento customer-address:region-import US`
